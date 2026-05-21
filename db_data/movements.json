@@ -1,0 +1,50 @@
+[
+  {
+    "id": "mov_1",
+    "product_id": "stk_1",
+    "product_name": "Apple iPhone 15 Pro Max 256GB",
+    "type": "giris",
+    "quantity": 30,
+    "user": "Ahmet Yılmaz",
+    "timestamp": "2026-05-20T10:00:00Z",
+    "notes": "Distribütörden teslim alındı",
+    "cost": 62000,
+    "price": 77000
+  },
+  {
+    "id": "mov_2",
+    "product_id": "stk_2",
+    "product_name": "Samsung Galaxy S24 Ultra",
+    "type": "cikis",
+    "quantity": 5,
+    "user": "Can Demir",
+    "timestamp": "2026-05-21T11:15:00Z",
+    "notes": "Sipariş #9024 sevkiyatı",
+    "cost": 55000,
+    "price": 69999
+  },
+  {
+    "id": "mov_3",
+    "product_id": "stk_3",
+    "product_name": "Logitech MX Master 3S Mouse",
+    "type": "giris",
+    "quantity": 40,
+    "user": "Can Demir",
+    "timestamp": "2026-05-20T09:00:00Z",
+    "notes": "Yeni ithalat partisi ekleme",
+    "cost": 2400,
+    "price": 3499
+  },
+  {
+    "id": "mov_4",
+    "product_id": "stk_4",
+    "product_name": "Dell XPS 16 Intel Core Ultra 9",
+    "type": "cikis",
+    "quantity": 2,
+    "user": "Ahmet Yılmaz",
+    "timestamp": "2026-05-21T14:45:00Z",
+    "notes": "Kurumsal satış sevkiyatı",
+    "cost": 95000,
+    "price": 115000
+  }
+]

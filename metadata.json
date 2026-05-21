@@ -1,0 +1,6 @@
+{
+  "name": "Stok Takip ve Analiz Sistemi",
+  "description": "Gelişmiş barkod okuma, maliyet takibi, rol bazlı yetkilendirme, düşük stok uyarıları, ekip içi mesajlaşma, dosya paylaşımı ve bulut yedekleme özelliklerine sahip PostgreSQL tabanlı stok yönetim paneli.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "stk_1",
+    "barcode": "8690123456789",
+    "name": "Apple iPhone 15 Pro Max 256GB",
+    "category": "Telefon",
+    "stock_count": 45,
+    "min_threshold": 10,
+    "cost": 62000,
+    "price": 77000,
+    "location": "A1-Raf-3",
+    "updated_at": "2026-05-21T10:30:00Z"
+  },
+  {
+    "id": "stk_2",
+    "barcode": "8690123456790",
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "Telefon",
+    "stock_count": 8,
+    "min_threshold": 12,
+    "cost": 55000,
+    "price": 69999,
+    "location": "A1-Raf-4",
+    "updated_at": "2026-05-21T11:15:00Z"
+  },
+  {
+    "id": "stk_3",
+    "barcode": "8699876543210",
+    "name": "Logitech MX Master 3S Mouse",
+    "category": "Aksesuar",
+    "stock_count": 65,
+    "min_threshold": 15,
+    "cost": 2400,
+    "price": 3499,
+    "location": "B4-Raf-1",
+    "updated_at": "2026-05-20T09:00:00Z"
+  },
+  {
+    "id": "stk_4",
+    "barcode": "8699876543227",
+    "name": "Dell XPS 16 Intel Core Ultra 9",
+    "category": "Bilgisayar",
+    "stock_count": 4,
+    "min_threshold": 5,
+    "cost": 95000,
+    "price": 115000,
+    "location": "C2-Raf-1",
+    "updated_at": "2026-05-21T14:45:00Z"
+  },
+  {
+    "id": "stk_5",
+    "barcode": "8695554443332",
+    "name": "Asus ROG Swift PG27Monitor",
+    "category": "Monitör",
+    "stock_count": 14,
+    "min_threshold": 6,
+    "cost": 22000,
+    "price": 29500,
+    "location": "C5-Raf-3",
+    "updated_at": "2026-05-19T16:20:00Z"
+  },
+  {
+    "id": "stk_6",
+    "barcode": "8694443332221",
+    "name": "Anker PowerCore 24K Powerbank",
+    "category": "Aksesuar",
+    "stock_count": 3,
+    "min_threshold": 10,
+    "cost": 1900,
+    "price": 2890,
+    "location": "B4-Raf-2",
+    "updated_at": "2026-05-21T08:12:00Z"
+  },
+  {
+    "id": "stk_7",
+    "barcode": "8693332221110",
+    "name": "SteelSeries Apex Pro TKL Klavye",
+    "category": "Aksesuar",
+    "stock_count": 22,
+    "min_threshold": 8,
+    "cost": 4800,
+    "price": 6599,
+    "location": "B2-Raf-4",
+    "updated_at": "2026-05-18T15:00:00Z"
+  }
+]
